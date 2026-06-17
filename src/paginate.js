@@ -5,7 +5,7 @@
 function totalPages(itemCount, pageSize) {
   if (typeof pageSize !== "number" || pageSize <= 0)
     throw new RangeError("pageSize must be a positive number");
-  return Math.floor(itemCount / pageSize);
+  return Math.ceil(itemCount / pageSize);
 }
 
 // Slice `items` to the requested 1-based `page` at `pageSize` items

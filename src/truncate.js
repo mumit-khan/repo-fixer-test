@@ -7,7 +7,7 @@ function truncate(str, maxLength, ellipsis = "…") {
   if (typeof str !== "string") throw new TypeError("str must be a string");
   if (typeof maxLength !== "number" || maxLength < 1)
     throw new RangeError("maxLength must be a positive number");
-  if (str.length >= maxLength) {
+  if (str.length > maxLength) {
     return str.slice(0, maxLength - ellipsis.length) + ellipsis;
   }
   return str;
